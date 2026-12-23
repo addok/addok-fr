@@ -4,6 +4,8 @@ test:
 	python -m pytest
 testcoverage:
 	python -m pytest --cov-report lcov --cov=addok_fr tests/
+lint:
+	ruff check addok_fr tests
 clean:
 	rm -rf dist/ build/
 dist: clean test

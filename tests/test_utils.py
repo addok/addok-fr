@@ -126,3 +126,12 @@ from addok_fr.utils import phonemicize
 ])
 def test_phonemicize(input, output):
     assert phonemicize(Token(input)) == output
+
+
+def test_phonemicize_same_word_twice_keeps_each_metadata():
+    # The second one comes from the cache.
+    first = phonemicize(Token('lyon', position=0, is_last=False, raw='Lyon'))
+    second = phonemicize(Token('lyon', position=5, is_last=True, raw='LYON'))
+    assert first == second == 'lion'
+    assert (first.position, first.is_last, first.raw) == ([0], False, 'Lyon')
+    assert (second.position, second.is_last, second.raw) == ([5], True, 'LYON')

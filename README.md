@@ -20,7 +20,7 @@ It is only about the language. For the way addresses are written in France, use 
 ## Configuration
 
 The abbreviations need no configuration. For the words that sound the same, add `phonemicize` at the
-end of `PROCESSORS_PYPATHS`, in the [configuration file](https://addok.readthedocs.io/en/latest/config/) of addok:
+end of `PROCESSORS_PYPATHS`, in the [configuration file](https://addok.org/docs/config/) of addok:
 
 ```python
 PROCESSORS_PYPATHS = [
@@ -44,7 +44,7 @@ boulevar du far
 ## More
 
 - [Changelog](https://github.com/addok/addok-fr/blob/main/CHANGELOG.md)
-- [Documentation of addok](https://addok.readthedocs.io/en/latest/)
+- [Documentation of addok](https://addok.org/docs/)
 - Ask a question on the [forum](https://forum.geocommuns.fr/c/adresses/addok-le-geocodeur/17), in
   French or in English
 - Report a problem in the [issues of addok](https://github.com/addok/addok/issues)
